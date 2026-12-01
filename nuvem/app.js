@@ -240,7 +240,7 @@ async function mlTeste() {
 }
 
 function python(script, args, env) {
-  return new Promise((res, rej) => execFile('python3', [path.join(REPO, 'achadinhos', script), ...args], { cwd: REPO, env: { ...process.env, ...env }, timeout: 15 * 60 * 1000, maxBuffer: 1 << 24 }, (e, out, err) => {
+  return new Promise((res, rej) => execFile(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), [path.join(REPO, 'achadinhos', script), ...args], { cwd: REPO, env: { ...process.env, ...env }, timeout: 15 * 60 * 1000, maxBuffer: 1 << 24 }, (e, out, err) => {
     if (e) return rej(new Error((err || e.message).trim().split('\n').slice(-3).join(' | ')))
     res(out.trim())
   }))
