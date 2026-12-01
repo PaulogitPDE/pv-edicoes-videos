@@ -84,7 +84,18 @@ label { font-size:13px; color:var(--cinza); display:block; margin-top:8px }
 
   <section id="ml">
     <h2>Mercado Livre (busca automática)</h2>
+    <div id="mlApp" style="display:none">
+      <p class="peq">Passo 1: no <a href="https://developers.mercadolivre.com.br/devcenter" target="_blank">DevCenter do Mercado Livre</a>, abra o seu app, coloque em "URI de redirect" o endereço <b id="mlRedir"></b> e salve. Depois copie o App ID e a Secret Key de lá para cá.</p>
+      <input id="mlId" placeholder="App ID (números)">
+      <input id="mlSeg" placeholder="Secret Key" type="password">
+      <p class="lin"><button class="am" onclick="salvarApp()">Salvar app</button></p>
+    </div>
     <div id="mlInfo"></div>
+    <div id="mlColar" style="display:none">
+      <p class="peq">Depois de clicar em "Conectar Mercado Livre" e autorizar, o navegador abre o Google com um endereço que tem <b>?code=</b>. Copie esse endereço inteiro e cole aqui:</p>
+      <input id="mlUrl" placeholder="https://www.google.com/?code=TG-...">
+      <p class="lin"><button class="am" onclick="colarCodigo()">Concluir conexão</button></p>
+    </div>
   </section>
 
   <section>
@@ -140,8 +151,12 @@ async function carregar() {
   renderGrupos()
   // ML
   const m = E.ml
+  $('mlApp').style.display = m.app ? 'none' : 'block'
+  $('mlRedir').textContent = m.redirect
+  $('mlColar').style.display = m.app && m.colar && !m.conectado ? 'block' : 'none'
+  $('mlInfo').style.display = m.app ? 'block' : 'none'
   $('mlInfo').innerHTML = (m.conectado ? `<p>Conectado como <b>${esc(m.usuario || 'sua conta')}</b>.</p>` : `<p>Ainda não conectado. Entre com a sua conta do Mercado Livre para liberar a busca de produtos.</p>`) +
-    `<p class="lin"><a href="/ml/conectar"><button class="${m.conectado ? 'sec' : 'am'}">${m.conectado ? 'Conectar de novo' : 'Conectar Mercado Livre'}</button></a>` +
+    `<p class="lin"><a href="/ml/conectar" ${m.colar ? 'target="_blank"' : ''}><button class="${m.conectado ? 'sec' : 'am'}">${m.conectado ? 'Conectar de novo' : 'Conectar Mercado Livre'}</button></a>` +
     (m.conectado ? `<button class="sec" onclick="testeMl()">Testar API</button><button class="sec" ${m.buscando ? 'disabled' : ''} onclick="acao('/api/ml/buscar', {}, 'Busca iniciada, leva alguns minutos')">${m.buscando ? 'Buscando...' : 'Buscar produtos agora'}</button>` : '') + '</p>' +
     `<label><input type="checkbox" style="width:auto" ${c.busca_auto ? 'checked' : ''} onchange="acao('/api/config', {busca_auto:this.checked}, 'Salvo')"> Montar a fila sozinho todo dia às <input type="time" style="width:auto" value="${esc(c.hora_busca)}" onchange="acao('/api/config', {hora_busca:this.value}, 'Salvo')"></label>` +
     (m.busca ? `<p class="peq">Última busca: ${esc(m.busca.data)} (${esc(m.busca.tema)})</p>` : '') + '<pre class="peq" id="mlTeste"></pre>'
@@ -167,6 +182,8 @@ const campos = () => Object.fromEntries(['link','titulo','modelo','specs','de','
 async function previa() { try { $('prev').textContent = (await api('/api/oferta/previa', campos())).texto } catch (e) { aviso(e.message) } }
 async function addOferta() { const r = await acao('/api/oferta', campos(), 'Oferta na fila'); if (r) ['link','titulo','modelo','specs','de','por','imagem','hora'].forEach(k => $('o_' + k).value = ''), $('prev').textContent = '' }
 async function mensagem() { if (!$('m_texto').value.trim()) return aviso('Escreva a mensagem'); if (!confirm('Enviar agora para todos os grupos marcados?')) return; const r = await acao('/api/mensagem', { texto: $('m_texto').value, imagem: $('m_imagem').value.trim() }, 'Mensagem enviada'); if (r) $('m_texto').value = '' }
+async function salvarApp() { const j = await acao('/api/ml/app', { id: $('mlId').value, segredo: $('mlSeg').value }, 'App salvo'); if (j) { $('mlId').value = ''; $('mlSeg').value = '' } }
+async function colarCodigo() { const j = await acao('/api/ml/codigo', { url: $('mlUrl').value }); if (j) { $('mlUrl').value = ''; aviso('Mercado Livre conectado' + (j.usuario ? ' como ' + j.usuario : '')); testeMl() } }
 async function testeMl() { try { const j = await api('/api/ml/teste', {}); $('mlTeste').textContent = `Ofertas e preços: ${j.ofertas_do_produto === 200 ? 'liberado ✅' : 'bloqueado (' + j.ofertas_do_produto + ')'}\nMais vendidos: ${j.mais_vendidos === 200 ? 'liberado ✅' : j.mais_vendidos}` } catch (e) { aviso(e.message) } }
 async function atualizarApp() { if (!confirm('Atualizar e reiniciar o app?')) return; await acao('/api/atualizar', {}, 'Atualizando, volte em 30 s') }
 carregar(); setInterval(() => { if ($('app').style.display !== 'none' && !document.hidden) carregar() }, 5000)

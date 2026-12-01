@@ -197,15 +197,35 @@ async function ciclo() {
 }
 
 // ---------- Mercado Livre (OAuth da conta do usuário) ----------
-const ML_REDIRECT = `${BASE_URL}/ml/retorno`
+// No PC (http://localhost) o Mercado Livre não aceita voltar para o painel, então ele volta para uma página https
+// qualquer e o usuário cola no painel o endereço que apareceu (com ?code=...).
+const ML_REDIRECT = process.env.ML_REDIRECT_URI || (BASE_URL.startsWith('https://') ? `${BASE_URL}/ml/retorno` : 'https://www.google.com/')
+const ML_COLAR = !ML_REDIRECT.startsWith(BASE_URL)
+// ID e chave do app do ML: variáveis de ambiente ou salvos pelo próprio painel (dados/ml-app.json, só nesta máquina)
+const mlApp = () => { const a = ler('ml-app.json', {}); return { id: process.env.ML_CLIENT_ID || a.id || '', segredo: process.env.ML_CLIENT_SECRET || a.segredo || '' } }
 const mlConectado = () => !!ler('ml.json', null)?.refresh_token
+async function mlTrocarCodigo(code) {
+  const app = mlApp()
+  const r = await fetch('https://api.mercadolibre.com/oauth/token', {
+    method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', accept: 'application/json' },
+    body: new URLSearchParams({ grant_type: 'authorization_code', client_id: app.id, client_secret: app.segredo, code, redirect_uri: ML_REDIRECT }),
+  })
+  const j = await r.json()
+  if (!r.ok) throw new Error('Mercado Livre recusou: ' + (j.message || j.error || r.status))
+  let nickname = null
+  try { nickname = (await (await fetch('https://api.mercadolibre.com/users/me', { headers: { Authorization: 'Bearer ' + j.access_token } })).json()).nickname } catch {}
+  salvar('ml.json', { access_token: j.access_token, refresh_token: j.refresh_token, expira: Date.now() + j.expires_in * 1000, user_id: j.user_id, nickname })
+  fs.rmSync(arq('ml-state.json'), { force: true })
+  log(`Mercado Livre conectado (${nickname || j.user_id})`)
+  return { ok: true, usuario: nickname }
+}
 async function mlToken() {
   const t = ler('ml.json', null)
   if (!t) return null
   if (t.expira > Date.now() + 5 * 60 * 1000) return t.access_token
   const r = await fetch('https://api.mercadolibre.com/oauth/token', {
     method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', accept: 'application/json' },
-    body: new URLSearchParams({ grant_type: 'refresh_token', client_id: process.env.ML_CLIENT_ID, client_secret: process.env.ML_CLIENT_SECRET, refresh_token: t.refresh_token }),
+    body: new URLSearchParams({ grant_type: 'refresh_token', client_id: mlApp().id, client_secret: mlApp().segredo, refresh_token: t.refresh_token }),
   })
   const j = await r.json()
   if (!r.ok) { log('ML: falha ao renovar token: ' + (j.message || r.status)); return null }
@@ -273,7 +293,7 @@ async function estado() {
   const { data } = agora(), c = config(), fila = await filaDoDia(data), env = enviados()
   return {
     whatsapp: estadoWa, qr: qrAtual, numero: sock?.user?.id?.split(':')[0] || null,
-    config: c, ml: { conectado: mlConectado(), usuario: ler('ml.json', {}).nickname || null, busca: ler('busca.json', null), buscando },
+    config: c, ml: { app: !!(mlApp().id && mlApp().segredo), colar: ML_COLAR, redirect: ML_REDIRECT, conectado: mlConectado(), usuario: ler('ml.json', {}).nickname || null, busca: ler('busca.json', null), buscando },
     grupos: c.grupos.map(id => ({ id, nome: gruposCache.get(id)?.subject || id, membros: gruposCache.get(id)?.participants?.length })),
     fila: { data, origem: fila.origem, ofertas: (fila.ofertas || []).map(o => ({ ...o, status: env[`${data}:${o.id}`] || null })) },
     eventos: eventos.slice(0, 40),
@@ -339,6 +359,18 @@ const rotas = {
   },
   'POST /api/whatsapp/sair': async () => { try { await sock?.logout() } catch {} fs.rmSync(arq('auth'), { recursive: true, force: true }); return { ok: true } },
   'POST /api/ml/teste': async () => mlTeste(),
+  'POST /api/ml/app': async b => {
+    const id = String(b.id || '').trim(), segredo = String(b.segredo || '').trim()
+    if (!/^\d+$/.test(id) || !segredo) throw new Error('confira o App ID (só números) e a Secret Key')
+    salvar('ml-app.json', { id, segredo }); log('App do Mercado Livre salvo'); return { ok: true }
+  },
+  'POST /api/ml/codigo': async b => {
+    const t = String(b.url || '').trim()
+    let code = t
+    try { code = new URL(t).searchParams.get('code') || '' } catch {}
+    if (!code || /\s/.test(code)) throw new Error('não achei o código: cole o endereço inteiro que apareceu depois de autorizar')
+    return mlTrocarCodigo(code)
+  },
   'POST /api/ml/buscar': async b => { buscarProdutos(b.tema || TEMAS[agora().dia]).catch(e => log('busca falhou: ' + e.message)); return { ok: true } },
   'POST /api/atualizar': async () => {
     await new Promise((res, rej) => execFile('bash', ['-c', 'git pull --ff-only && cd nuvem && npm install --omit=dev --no-audit --no-fund'], { cwd: REPO, timeout: 5 * 60 * 1000 }, (e, out, err) => e ? rej(new Error((err || e.message).slice(-300))) : res(out)))
@@ -367,23 +399,13 @@ http.createServer(async (req, res) => {
     if (!logado(req)) return json(res, 401, { erro: 'faça login' })
     if (req.method === 'GET' && url.pathname === '/ml/conectar') {
       const st = crypto.randomBytes(16).toString('hex'); salvar('ml-state.json', { st, ate: Date.now() + 15 * 60 * 1000 })
-      res.writeHead(302, { location: `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=${encodeURIComponent(process.env.ML_CLIENT_ID || '')}&redirect_uri=${encodeURIComponent(ML_REDIRECT)}&state=${st}` })
+      res.writeHead(302, { location: `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=${encodeURIComponent(mlApp().id)}&redirect_uri=${encodeURIComponent(ML_REDIRECT)}&state=${st}` })
       return res.end()
     }
     if (req.method === 'GET' && url.pathname === '/ml/retorno') {
       const esperado = ler('ml-state.json', {})
       if (!url.searchParams.get('code') || url.searchParams.get('state') !== esperado.st || esperado.ate < Date.now()) throw new Error('retorno do Mercado Livre inválido, tente conectar de novo')
-      const r = await fetch('https://api.mercadolibre.com/oauth/token', {
-        method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', accept: 'application/json' },
-        body: new URLSearchParams({ grant_type: 'authorization_code', client_id: process.env.ML_CLIENT_ID, client_secret: process.env.ML_CLIENT_SECRET, code: url.searchParams.get('code'), redirect_uri: ML_REDIRECT }),
-      })
-      const j = await r.json()
-      if (!r.ok) throw new Error('Mercado Livre recusou: ' + (j.message || j.error || r.status))
-      let nickname = null
-      try { nickname = (await (await fetch('https://api.mercadolibre.com/users/me', { headers: { Authorization: 'Bearer ' + j.access_token } })).json()).nickname } catch {}
-      salvar('ml.json', { access_token: j.access_token, refresh_token: j.refresh_token, expira: Date.now() + j.expires_in * 1000, user_id: j.user_id, nickname })
-      fs.rmSync(arq('ml-state.json'), { force: true })
-      log(`Mercado Livre conectado (${nickname || j.user_id})`)
+      await mlTrocarCodigo(url.searchParams.get('code'))
       res.writeHead(302, { location: '/#ml' }); return res.end()
     }
     const rota = rotas[`${req.method} ${url.pathname}`]
