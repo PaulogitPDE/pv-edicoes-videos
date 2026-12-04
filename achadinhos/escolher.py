@@ -25,6 +25,7 @@ AFILIADO = {'matt_word': 'paulovitorlemes', 'matt_tool': '37931087'}
 
 # tema -> categorias (mais vendidos de cada uma)
 TEMAS = {
+    'natal': ['MLB117806', 'MLB117801', 'MLB117799', 'MLB117803'],
     'casa': ['MLB1618', 'MLB436414', 'MLB264051', 'MLB1613', 'MLB1631'],
     'cozinha': ['MLB1618', 'MLB438284'],
     'tech': ['MLB3813', 'MLB454379', 'MLB430918', 'MLB417704'],
