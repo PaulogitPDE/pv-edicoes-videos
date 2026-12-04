@@ -134,7 +134,15 @@ def avaliar(pid, posicao, categoria, precos, hoje):
         return None, 'eletrônico de marca desconhecida'
     if not p.get('pictures'):
         return None, 'sem foto'
-    ofertas = (get(f'/products/{pid}/items') or {}).get('results', [])
+    resp = get(f'/products/{pid}/items')
+    if resp is None and os.environ.get('SEM_PRECO'):
+        # plano B (API de ofertas bloqueada, 403): só catálogo; o link /p/ abre a oferta que o próprio ML destaca
+        return {'id': pid, 'posicao_mais_vendidos': posicao, 'categoria': categoria, 'nome': p['name'],
+                'marca': attrs.get('BRAND'), 'modelo': attrs.get('MODEL'),
+                'destaques': [f['text'] for f in p.get('main_features', [])][:4],
+                'fotos': [f['url'] for f in p['pictures'][:4]], 'preco': None, 'preco_de': None,
+                'link': link_afiliado(pid)}, None
+    ofertas = (resp or {}).get('results', [])
     boas = []
     for o in sorted(ofertas, key=lambda o: o['price']):
         motivo = oferta_segura(o, eletronico)

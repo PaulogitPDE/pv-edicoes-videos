@@ -10,7 +10,7 @@ import json, os, sys
 # ACHADINHOS_DIR: pasta de dados (usados, preços, fila, artes); no servidor da nuvem fica fora do clone do repo
 AQUI = os.environ.get('ACHADINHOS_DIR') or os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/PaulogitPDE/pv-edicoes-videos/main/'
-HORAS = ['09:00', '11:00', '13:00', '15:00', '18:00', '19:30', '20:30', '21:30']
+HORAS = os.environ.get('FILA_HORAS', '09:00,11:00,13:00,15:00,18:00,19:30,20:30,21:30').split(',')
 DIAS_SEM_REPETIR = 14
 
 
@@ -34,9 +34,13 @@ def texto(p, t):
         linhas += [f'*{modelo}*', '']
     if specs:
         linhas += [specs, '']
-    if p.get('preco_de') and p['preco_de'] > p['preco']:
-        linhas.append(f"~De: {brl(p['preco_de'])}~")
-    linhas += [f"*Por: {brl(p['preco'])}*", '', 'Link para compra:', p['link'], '',
+    if p.get('preco') is None:
+        linhas += ['💰 *Veja o preço com desconto no link*', '']
+    else:
+        if p.get('preco_de') and p['preco_de'] > p['preco']:
+            linhas.append(f"~De: {brl(p['preco_de'])}~")
+        linhas += [f"*Por: {brl(p['preco'])}*", '']
+    linhas += ['Link para compra:', p['link'], '',
                '📌 Anúncio | Preços podem subir rapidamente']
     return '\n'.join(linhas)
 
