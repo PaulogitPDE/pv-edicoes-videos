@@ -29,7 +29,7 @@ def texto(p, t):
     emoji = t.get('emoji', '🔥')
     modelo = t.get('modelo') or ' '.join(x for x in (p.get('marca'), p.get('modelo')) if x)
     specs = t.get('specs') or ' - '.join(curto(d, 45) for d in (p.get('destaques') or [])[:2])
-    linhas = [f'{emoji} *{titulo}*', '']
+    linhas = (['🎄 *ESPECIAL DE NATAL* 🎅', ''] if os.environ.get('TEMA_NATAL') else []) + [f'{emoji} *{titulo}*', '']
     if modelo:
         linhas += [f'*{modelo}*', '']
     if specs:
@@ -78,19 +78,20 @@ def arte(p, data):
         rec.putalpha(m)
     esc = min(800 / rec.width, 760 / rec.height)
     rec = rec.resize((int(rec.width * esc), int(rec.height * esc)), Image.LANCZOS)
-    fundo = Image.new('RGBA', (S, S), (240, 200, 60, 255))
+    natal = bool(os.environ.get('TEMA_NATAL'))
+    fundo = Image.new('RGBA', (S, S), (178, 24, 38, 255) if natal else (240, 200, 60, 255))
     x, y = (S - rec.width) // 2, (S - 150 - rec.height) // 2 + 30
     sombra = Image.new('RGBA', (S, S), (0, 0, 0, 0))
-    sombra.paste((120, 90, 0, 110), (x + 14, y + 24), rec.getchannel('A'))
+    sombra.paste(((60, 0, 8, 120) if natal else (120, 90, 0, 110)), (x + 14, y + 24), rec.getchannel('A'))
     fundo = Image.alpha_composite(fundo, sombra.filter(ImageFilter.GaussianBlur(22)))
     fundo.alpha_composite(rec, (x, y))
     d = ImageDraw.Draw(fundo)
     f = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf', 54)
-    d.text((S // 2, S - 80), 'Achadinhos do PV', font=f, fill=(255, 255, 255, 230), anchor='mm')
-    destino = os.path.join(AQUI, 'ofertas', data, f"{p['id']}.jpg")
+    d.text((S // 2, S - 80), 'Achadinhos do PV' + (' • Especial de Natal' if natal else ''), font=f if not natal else ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf', 46), fill=(255, 255, 255, 235), anchor='mm')
+    destino = os.path.join(AQUI, 'ofertas', data, f"{p['id']}{'-natal' if natal else ''}.jpg")
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     fundo.convert('RGB').save(destino, quality=90)
-    return RAW + f"achadinhos/ofertas/{data}/{p['id']}.jpg"
+    return RAW + f"achadinhos/ofertas/{data}/{os.path.basename(destino)}"
 
 
 def main():
