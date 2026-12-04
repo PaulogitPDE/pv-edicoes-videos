@@ -166,8 +166,58 @@ async function enviarParaGrupos(texto, imagem) {
     await enviar(g, imagem ? { image: imagem, caption: texto } : { text: texto })
   }
 }
+// ---------- preço lido da página pública do produto (a API de preços do ML dá 403 desde 24/11) ----------
+// Abre a página /p/ no Chrome instalado no PC (playwright-core, sem baixar navegador), uma vez por oferta, na hora do envio.
+const SEM_PRECO = '💰 *Veja o preço com desconto no link*'
+async function precoDaPagina(link) {
+  const m = /\/p\/(MLB\d+)/.exec(link || '')
+  if (!m) return null
+  let browser
+  try {
+    const { chromium } = await import('playwright-core')
+    browser = await chromium.launch({ channel: process.env.CHROME_CANAL || 'chrome', headless: true })
+    const page = await browser.newPage({ locale: 'pt-BR' })
+    await page.goto(`https://www.mercadolivre.com.br/p/${m[1]}`, { waitUntil: 'domcontentloaded', timeout: 45000 })
+    await page.waitForSelector('.ui-pdp-price__second-line, script[type="application/ld+json"]', { timeout: 15000 }).catch(() => {})
+    const r = await page.evaluate(() => {
+      const num = el => {
+        if (!el) return null
+        const f = el.querySelector('.andes-money-amount__fraction'), c = el.querySelector('.andes-money-amount__cents')
+        if (!f) return null
+        const n = Number(f.textContent.replace(/\D/g, '') + (c ? '.' + c.textContent.replace(/\D/g, '') : ''))
+        return n > 0 ? n : null
+      }
+      let por = num(document.querySelector('.ui-pdp-price__second-line'))
+      if (!por) for (const sc of document.querySelectorAll('script[type="application/ld+json"]')) {
+        try {
+          for (const x of [].concat(JSON.parse(sc.textContent))) {
+            const of = [].concat(x.offers || [])[0]
+            const v = of && Number(of.price ?? of.lowPrice)
+            if (v > 0) { por = v; break }
+          }
+        } catch {}
+        if (por) break
+      }
+      const de = num(document.querySelector('.ui-pdp-price__original-value')) || num(document.querySelector('s.andes-money-amount--previous'))
+      return { por, de }
+    })
+    if (!r.por) return null
+    if (!(r.de > r.por && r.de < r.por * 3)) r.de = null
+    return r
+  } catch (e) { log('não consegui ler o preço: ' + e.message.slice(0, 150)); return null }
+  finally { await browser?.close().catch(() => {}) }
+}
+async function comPreco(texto) {
+  if (!texto || !texto.includes(SEM_PRECO)) return texto
+  const link = (/https:\/\/www\.mercadolivre\.com\.br\/p\/MLB\d+\S*/.exec(texto) || [])[0]
+  const p = await precoDaPagina(link)
+  if (!p) return texto
+  log(`preço lido da página: ${brl(p.por)}${p.de ? ' (de ' + brl(p.de) + ')' : ''}`)
+  return texto.replace(SEM_PRECO, (p.de ? `~De: ${brl(p.de)}~\n` : '') + `*Por: ${brl(p.por)}*`)
+}
+
 async function enviarOferta(o, data) {
-  await enviarParaGrupos(o.texto, await imagemDaOferta(o, data))
+  await enviarParaGrupos(await comPreco(o.texto), await imagemDaOferta(o, data))
   marcarEnviado(`${data}:${o.id}`, new Date().toISOString())
   log(`oferta enviada: ${o.texto.split('\n')[0].slice(0, 60)}`)
 }
@@ -351,8 +401,10 @@ const rotas = {
     if (!o) throw new Error('oferta não encontrada')
     await enviarOferta(o, dia); return { ok: true }
   },
+  'POST /api/preco': async b => ({ preco: await precoDaPagina(b.link), texto: b.texto ? await comPreco(b.texto) : undefined }),
   'POST /api/mensagem': async b => {
     if (!b.texto) throw new Error('mensagem vazia')
+    if (b.com_preco) b.texto = await comPreco(b.texto)
     let img = null
     if (b.imagem) { const r = await fetch(b.imagem); if (!r.ok) throw new Error('não consegui baixar a imagem'); img = Buffer.from(await r.arrayBuffer()) }
     await enviarParaGrupos(b.texto, img); log('mensagem avulsa enviada'); return { ok: true }
