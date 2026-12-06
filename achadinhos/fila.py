@@ -22,6 +22,38 @@ def curto(nome, n=60):
     return nome if len(nome) <= n else nome[:n].rsplit(' ', 1)[0].rstrip(' -,|')
 
 
+# Natal (pedido do usuário em 06/12): chamadas variadas em vez de "Especial de Natal" fixo
+GANCHOS_PRESENTE = [
+    '🎁 *Perfeito para dar de presente!*',
+    '🎅 *O Papai Noel chegou mais cedo!*',
+    '🎄 *Já garantiu o presente de Natal?*',
+    '😍 *Presente certeiro pra quem você ama*',
+    '🤫 *Amigo secreto resolvido!*',
+    '⏰ *Corre que o Natal tá chegando!*',
+    '✨ *Presente que todo mundo vai amar*',
+    '🔔 *Promoção de Natal no ar!*',
+]
+GANCHOS_DECOR = [
+    '🎄 *Pra deixar a casa no clima de Natal*',
+    '✨ *Sua decoração de Natal vai brilhar*',
+    '🎅 *O Papai Noel aprovou esse aqui!*',
+    '🏡 *Casa enfeitada, Natal garantido*',
+    '⭐ *Monte um Natal lindo gastando pouco*',
+    '🔔 *Faltam poucos dias, já decorou?*',
+]
+_uso = {'p': 0, 'd': 0}
+
+
+def gancho_natal(p):
+    nome = p.get('nome', '').lower()
+    decor = any(k in nome for k in ('natal', 'noel', 'árvore', 'arvore', 'festão', 'festao', 'pisca', 'guirlanda', 'presépio'))
+    k, lista = ('d', GANCHOS_DECOR) if decor else ('p', GANCHOS_PRESENTE)
+    _uso[k] += 1
+    if not decor and _uso[k] % 3 == 0:
+        return ''  # nem toda oferta precisa de chamada de Natal
+    return lista[(_uso[k] - 1 + dt.date.today().toordinal()) % len(lista)]
+
+
 def texto(p, t):
     """Formato pedido pelo usuário em 01/11 (modelo de grupo de ofertas):
     emoji + TÍTULO em caixa alta, marca e modelo, specs curtas, De riscado / Por, link e aviso."""
@@ -29,7 +61,8 @@ def texto(p, t):
     emoji = t.get('emoji', '🔥')
     modelo = t.get('modelo') or ' '.join(x for x in (p.get('marca'), p.get('modelo')) if x)
     specs = t.get('specs') or ' - '.join(curto(d, 45) for d in (p.get('destaques') or [])[:2])
-    linhas = (['🎄 *ESPECIAL DE NATAL* 🎅', ''] if os.environ.get('TEMA_NATAL') else []) + [f'{emoji} *{titulo}*', '']
+    gancho = t.get('gancho') or (gancho_natal(p) if os.environ.get('TEMA_NATAL') else '')
+    linhas = ([gancho, ''] if gancho else []) + [f'{emoji} *{titulo}*', '']
     if modelo:
         linhas += [f'*{modelo}*', '']
     if specs:
