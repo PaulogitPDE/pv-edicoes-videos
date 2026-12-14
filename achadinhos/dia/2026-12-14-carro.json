@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-14",
+ "tema": "carro",
+ "produtos": [
+  {
+   "id": "MLB26380332",
+   "posicao_mais_vendidos": 19,
+   "categoria": "MLB5672",
+   "nome": "Vonixx Blend 500ml Proteção E Brilho + Flanela Microfibra",
+   "marca": "Vonixx",
+   "modelo": "Blend y franela",
+   "destaques": [
+    "A base da cera é carnaúba.",
+    "Com fanela.",
+    "Aroma de baunilha."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_660778-MLA110508992255_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_670713-MLA121331759276_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_879898-MLA110472738847_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_673774-MLA109594492776_042026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB26380332?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB81819641",
+   "posicao_mais_vendidos": 20,
+   "categoria": "MLB5672",
+   "nome": "Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Comunicador Motoqueiro Sem Fio Kateluo",
+   "marca": "KATELUO",
+   "modelo": "Comunicador Fone Moto",
+   "destaques": [
+    "Alcance máximo de 1.2km.",
+    "Até 1 motociclistas conectados.",
+    "Compatível com os seguintes sistemas operacionais: Android e iOS."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_648864-MLA121204057331_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_963021-MLA119487550940_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_902064-MLA119488023206_112026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB81819641?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": []
+}
