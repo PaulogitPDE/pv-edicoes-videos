@@ -1,0 +1,53 @@
+{
+ "data": "2026-12-15",
+ "tema": "cozinha",
+ "produtos": [
+  {
+   "id": "MLB35276826",
+   "posicao_mais_vendidos": 7,
+   "categoria": "MLB438284",
+   "nome": "Sanduicheira Grill 2 Em 1 Kian Preta Elétrica 750w Cor Preto,Seu Mixto Quente Ultra Rápido, e Outros Petiscos",
+   "marca": "Kian",
+   "modelo": "ANTIADERENTE PÃO CARNE MISTO",
+   "destaques": [
+    "Tem a capacidade de 2 sanduíches.",
+    "Possui placas para antiaderente.",
+    "Sanduíches preparados com rapidez e facilidade.",
+    "Possibilita o preparo Sem Óleo, o que torna o alimento mais saudável."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_811189-MLA117367368715_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_691664-MLA117367368721_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_941013-MLA114920928907_072026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_698420-MLA115899811460_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB35276826?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB62782082",
+   "posicao_mais_vendidos": 18,
+   "categoria": "MLB1618",
+   "nome": "Coador De Café Inox 103 Com Filtro Permanente Reutilizável Aço Inox Premium Durável Fácil De Lavar",
+   "marca": "TRAGALUZ",
+   "modelo": "Coador 103 Inox",
+   "destaques": [
+    "Capacidade de 80 g para preparar café na medida certa.",
+    "Material em aço inoxidável que não enferruja.",
+    "Filtro permanente reutilizável e fácil de lavar.",
+    "Malha fina que garante coagem uniforme e sem resíduos."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_908053-MLA100195009781_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_747681-MLA100194861945_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_677768-MLA99709345856_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_715757-MLA99709198344_122025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB62782082?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": []
+}
