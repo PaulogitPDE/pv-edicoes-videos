@@ -1,0 +1,267 @@
+{
+ "data": "2026-12-19",
+ "tema": "tech",
+ "produtos": [
+  {
+   "id": "MLB24028629",
+   "posicao_mais_vendidos": 1,
+   "categoria": "MLB3813",
+   "nome": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto",
+   "marca": "Anker",
+   "modelo": "P20i",
+   "destaques": [
+    "Seu alcance sem fio é de 15 m.",
+    "Com estojo de carregamento sem fio.",
+    "Inclui microfone.",
+    "Resistentes à água."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_827409-MLA87504171971_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_876547-MLA87177560354_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_846372-MLA87504162329_072025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB24028629?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB18610706",
+   "posicao_mais_vendidos": 2,
+   "categoria": "MLB454379",
+   "nome": "Logitech Mk235 ABNT2 Português Teclado E Mouse Grafite Preto",
+   "marca": "Logitech",
+   "modelo": "MK235",
+   "destaques": [
+    "Kit composto por teclado K235 e mouse M170.",
+    "Adequados para windows 7 e versões superiores.",
+    "Resistentes a respingos.",
+    "Mouse com sensor óptico e resolução de 1000 dpi."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_735713-MLA99973706633_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_968074-MLA88024564820_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_680865-MLA81628379325_122024-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_697908-MLA111822786151_052026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB18610706?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB46202402",
+   "posicao_mais_vendidos": 3,
+   "categoria": "MLB417704",
+   "nome": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
+   "marca": "Huawei",
+   "modelo": "Band 10",
+   "destaques": [
+    "Resistente à água.",
+    "Conectividade Bluetooth.",
+    "Com tela AMOLED de 194×368 pixels."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_634234-MLA108425688709_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_630815-MLA108425390697_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_833230-MLA108425748445_032026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB46202402?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB1019713876",
+   "posicao_mais_vendidos": 11,
+   "categoria": "MLB3813",
+   "nome": "Carregador Fonte Usb-c 20w Compativel com iPhone Tipo-c Turbo Adaptador Branco - Distribuidor Autorizado",
+   "marca": "Apple",
+   "modelo": "A2465",
+   "destaques": [
+    "A voltagem de entrada é de 127/220V(Bivolt).",
+    "Compatível com: Apple.",
+    "Recarregue a bateria de seus dispositivos de forma rápida e eficiente.",
+    "20W de potência."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_922337-MLA117833547829_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_979609-MLA116337063066_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_964341-MLA117832794249_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_735478-MLA116337615532_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB1019713876?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": [
+  {
+   "id": "MLB72674962",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB47609067",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB62080137",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64997788",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB50592250",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB80706033",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53988081",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB48918581",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52053098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB47889235",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB61702644",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53220519",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66497052",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB20266125",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB78298533",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69012905",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB47814270",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB48947564",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB79400859",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB34229153",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25263382",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65598839",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64212276",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB70514530",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB67713674",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65103392",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53218854",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB81762750",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53569339",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69736200",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB59323062",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB54534462",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB81043250",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66795656",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB73940733",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB16211422",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB20949548",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64244402",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65271168",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65526617",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB67711993",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB42553350",
+   "motivo": "eletrônico de marca desconhecida"
+  }
+ ]
+}
