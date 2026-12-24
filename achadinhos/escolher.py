@@ -47,7 +47,7 @@ MARCAS_ELETRONICOS = {'logitech', 'huawei', 'xiaomi', 'redmi', 'samsung', 'jbl',
                       'i2go', 'haylou', 'rapoo', 'hp', 'dell', 'asus', 'acer', 'lg', 'aoc', 'hyperx', 'razer',
                       'corsair', 'mondial', 'c3tech', 'soundcore', 'kwg', 'goldentec', 'mi', 'oneplus', 'realme'}
 MIN_VENDAS_VENDEDOR = 1000
-DIAS_SEM_REPETIR = 14
+DIAS_SEM_REPETIR = 9  # repete após 10 dias (24/12)
 
 _tok = None
 _vendedores = {}

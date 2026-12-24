@@ -11,7 +11,7 @@ import json, os, sys
 AQUI = os.environ.get('ACHADINHOS_DIR') or os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/PaulogitPDE/pv-edicoes-videos/main/'
 HORAS = os.environ.get('FILA_HORAS', '09:00,11:00,13:00,15:00,18:00,19:30,20:30,21:30').split(',')
-DIAS_SEM_REPETIR = 14
+DIAS_SEM_REPETIR = 9  # repete após 10 dias (24/12)
 
 
 def brl(v):
