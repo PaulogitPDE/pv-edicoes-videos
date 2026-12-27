@@ -1,0 +1,243 @@
+{
+ "data": "2026-12-27",
+ "tema": "setup",
+ "produtos": [
+  {
+   "id": "MLB47044981",
+   "posicao_mais_vendidos": 12,
+   "categoria": "MLB447778",
+   "nome": "Fone de Ouvido Gamer com Fio - Quantum 100M2 - Driver de 40mm, Microfone Boom Removível, Compatível com PC e Consoles, JBL QuantumSOUND Signature - Preto",
+   "marca": "JBL",
+   "modelo": "Quantum 100m2",
+   "destaques": [
+    "JBL QuantumSOUND Signature para ouvir detalhes sonoros que ajudam a acompanhar a ação do jogo.",
+    "Drivers de 40 mm reproduzem explosões, efeitos e sons do jogo com áudio realista.",
+    "Microfone direcional removível com função mudo para conversar com a equipe e silenciar a voz quando necessário.",
+    "Tecido respirável, espuma de memória e haste leve ajudam a reduzir o incômodo durante longas sessões de jogo."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_913023-MLA110131689717_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_607518-MLA118748537611_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_719495-MLA117164396646_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_839234-MLA118748389113_102026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB47044981?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB43534649",
+   "posicao_mais_vendidos": 14,
+   "categoria": "MLB447778",
+   "nome": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Fit Preto",
+   "marca": "JBL",
+   "modelo": "JBLWBUDS2BLK",
+   "destaques": [
+    "Inclui microfone.",
+    "Confortáveis e práticos. "
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_705864-MLA99523953334_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_872448-MLA116951549454_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_807962-MLA118515664101_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_880696-MLA118515225721_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB43534649?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB42520227",
+   "posicao_mais_vendidos": 17,
+   "categoria": "MLB417704",
+   "nome": "Smartwatch Xiaomi Redmi Watch 5 Lite 1.96 Preto",
+   "marca": "Xiaomi",
+   "modelo": "5 Lite",
+   "destaques": [
+    "18 dias de duração da bateria.",
+    "Resistente à água.",
+    "Com GPS integrado.",
+    "Com tela AMOLED de 410x502."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_748690-MLA109857707572_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_779006-MLA119924571115_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_625071-MLA99989591849_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_827372-MLA82429593723_022025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB42520227?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": [
+  {
+   "id": "MLB50860259",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB72674962",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB27065699",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB80245753",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82244143",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB24117280",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64997788",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB51757399",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB53988081",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25980994",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB18010993",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB20266125",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB68244387",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52053098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25263382",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB48947564",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82231098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB32333269",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB58005492",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69012905",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53998755",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64212276",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB33997846",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53218854",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB19444510",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB65103392",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69736200",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB62754381",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB34229153",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52304672",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB16211422",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82887331",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64244402",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB47407742",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66795656",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB54534462",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB40347107",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB64922513",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB60049361",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65770864",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB10295973",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB78867861",
+   "motivo": "eletrônico de marca desconhecida"
+  }
+ ]
+}
