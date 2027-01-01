@@ -1,0 +1,234 @@
+{
+ "data": "2027-01-01",
+ "tema": "setup",
+ "produtos": [
+  {
+   "id": "MLB48468943",
+   "posicao_mais_vendidos": 12,
+   "categoria": "MLB447778",
+   "nome": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
+   "marca": "Redragon",
+   "modelo": "H510-LT",
+   "destaques": [
+    "Unidades de diafragma de 5.3 cm que reproduzem frequências de 20 Hz a 20 kHz para detalhamento sonoro em jogos.",
+    "Conector P3 de 3.5 mm que permite conexão direta em controles de PlayStation 5 e outros dispositivos com entrada única.",
+    "Microfone removível com cancelamento de ruído que permite a comunicação clara durante partidas online.",
+    "Cabo de 1.8 m que proporciona alcance para uso em consoles ou computadores mantendo a mobilidade básica."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_736961-MLA99480293420_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_734190-MLA95935318665_102025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_666402-MLA95935052529_102025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB48468943?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB65541449",
+   "posicao_mais_vendidos": 13,
+   "categoria": "MLB447778",
+   "nome": "Fone de Ouvido On-ear Sem Fio JBL Tune 530BT Pure Bass Preto",
+   "marca": "JBL",
+   "modelo": "Tune 530BT",
+   "destaques": [
+    "Drivers de 33 mm com JBL Pure Bass entregam graves profundos para músicas, vídeos e outros conteúdos.",
+    "Até 76 horas de bateria e carga rápida de 5 minutos para até 5 horas adicionais de reprodução.",
+    "Dois microfones com beamforming captam sua voz e reduzem ruídos externos para chamadas mais claras.",
+    "Bluetooth 6.0 com conexão multiponto permite alternar entre dois dispositivos sem precisar refazer o pareamento."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_740121-MLA121516920914_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_621234-MLA121278418210_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_706358-MLA118747940443_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_745083-MLA118748258971_102026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB65541449?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": [
+  {
+   "id": "MLB50196682",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB72674962",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB27065699",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB50860259",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB82244143",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25980994",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64997788",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB24117280",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53988081",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB68244387",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB51757399",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB48947564",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82231098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB32333269",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB53998755",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64212276",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25263382",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53218854",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB60049361",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52053098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB62754381",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69012905",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB18010993",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69736200",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB19444510",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB80804240",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52304672",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB47407742",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB78867861",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB34229153",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB33997846",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB16211422",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82887331",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65103392",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64922513",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB39936557",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB70387864",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB64244402",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB80248155",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB84258135",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66795656",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB51757613",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB54534462",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66176437",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65770864",
+   "motivo": "eletrônico de marca desconhecida"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "data": "2027-01-01",
+ "tema": "carro",
+ "produtos": [
+  {
+   "id": "MLB65770538",
+   "posicao_mais_vendidos": 6,
+   "categoria": "MLB5672",
+   "nome": "Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh",
+   "marca": "Woosh",
+   "modelo": "Woosh Bateria",
+   "destaques": [
+    "Proteção contra sobrecarga, evitando danos durante o carregamento.",
+    "Voltagem bivolt 110/22V inadequada para qualquer tomada padrão.",
+    "Cabo de 1.1 m permite flexibilidade e facilidade no uso diário.",
+    "Potência máxima de 90 W proporciona carregamento rápido e eficiente."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_712572-MLA119455735087_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_820826-MLA116830404262_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_612568-MLA118386049927_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_853921-MLA116830028506_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB65770538?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB26380332",
+   "posicao_mais_vendidos": 15,
+   "categoria": "MLB5672",
+   "nome": "Vonixx Blend 500ml Proteção E Brilho + Flanela Microfibra",
+   "marca": "Vonixx",
+   "modelo": "Blend y franela",
+   "destaques": [
+    "A base da cera é carnaúba.",
+    "Com fanela.",
+    "Aroma de baunilha."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_660778-MLA110508992255_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_670713-MLA121331759276_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_879898-MLA110472738847_042026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_673774-MLA109594492776_042026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB26380332?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB67409469",
+   "posicao_mais_vendidos": 19,
+   "categoria": "MLB5672",
+   "nome": "Mini Compressor De Ar Digital Portátil Para Pneus Recarregável Com Lanterna Carro Moto Bolas",
+   "marca": "XIAOBANG",
+   "modelo": "Compressor De Ar",
+   "destaques": [
+    "Fluxo de ar de 35 l/min enche pneus e bolas rapidamente para emergências diárias.",
+    "Portátil com peso de 350 g e fácil de transportar em viagens ou no carro.",
+    "Pressão máxima de 150 psi ajustada com precisão no visor digital para segurança.",
+    "Alimentação por USB-C permite recargas práticas em qualquer lugar, transformando-o em indispensável para usos diários."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_943711-MLA109790901713_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_618779-MLA109793398385_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_660485-MLA108963014502_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_777324-MLA108963014506_032026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB67409469?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": []
+}

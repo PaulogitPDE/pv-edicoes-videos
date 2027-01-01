@@ -1,0 +1,142 @@
+{
+ "data": "2027-01-01",
+ "tema": "casa",
+ "produtos": [
+  {
+   "id": "MLB17001072",
+   "posicao_mais_vendidos": 1,
+   "categoria": "MLB264051",
+   "nome": "Lava Roupas Líquido Omo Lavanderia Profissional Lavagem 7 L",
+   "marca": "Omo",
+   "modelo": "Lavagem Perfeita",
+   "destaques": [
+    "Tecnologia avançada de compactação para maior rendimento.",
+    "Fórmula que não deixa resíduos que danificam as roupas.",
+    "Remove manchas eficientemente.",
+    "PH puro entre 7.0 e 8.0, ideal para cuidado das roupas."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_893134-MLA115783362979_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_835908-MLA121206029685_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_815698-MLA119490435794_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_661009-MLA119489794452_112026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB17001072?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB17001015",
+   "posicao_mais_vendidos": 2,
+   "categoria": "MLB264051",
+   "nome": "Sabão Líquido Omo Lavagem Perfeita 3l",
+   "marca": "Omo",
+   "modelo": "Lavagem Perfeita",
+   "destaques": [
+    "Perfume exclusivo de lavanda que dura até 14 dias.",
+    "Adequado para lavagem manual e na máquina.",
+    "Remove manchas na primeira lavagem.",
+    "Não deixa resíduos que danificam as roupas."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_652994-MLA84838922409_052025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_696674-MLA114986519430_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_864091-MLA116370616713_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_804406-MLA114986957628_082026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB17001015?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB79971653",
+   "posicao_mais_vendidos": 3,
+   "categoria": "MLB1631",
+   "nome": "Cordão de Luzes Natalinas 100 LED Branco Quente 9.5m para Árvore e Interior",
+   "marca": "DIALED",
+   "modelo": "Luzes Natalinas Pisca 100 LED",
+   "destaques": [
+    "A caixa de controle integrada permite alternar entre 8 modos de iluminação para ajustar o padrão visual do ambiente.",
+    "Os 100 LEDs integrados ao circuito geram o brilho necessário para cobrir áreas de ornamentação em interiores.",
+    "A alimentação por corrente doméstica permite manter a iluminação acionada continuamente sem interrupções por bateria.",
+    "O grau de proteção IP20 especifica a operação segura do item exclusivamente em áreas internas protegidas da umidade."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_736771-MLA117599831710_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_944625-MLA117225294132_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_984966-MLA118732724931_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_751362-MLA118732754301_102026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB79971653?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB16086214",
+   "posicao_mais_vendidos": 3,
+   "categoria": "MLB264051",
+   "nome": "Amaciante Downy Concentrado Brisa de Verão 3L Rende 12L",
+   "marca": "Downy",
+   "modelo": null,
+   "destaques": [
+    "Rende 132 lavagens."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_705918-MLA99600324822_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_772707-MLA93640523624_102025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_606110-MLA93640918650_102025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_930768-MLA93640849272_102025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB16086214?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB78857841",
+   "posicao_mais_vendidos": 4,
+   "categoria": "MLB1631",
+   "nome": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
+   "marca": "LARUNO",
+   "modelo": "Cascata Natal 400 Leds LARUNO",
+   "destaques": [
+    "A proteção IP44 garante resistência a respingos de água e chuva leve permitindo uso em áreas externas cobertas.",
+    "Os 400 LEDs distribuídos em 10 metros oferecem iluminação contínua com tecnologia de luz fixa sem oscilações.",
+    "O design extensível permite a conexão em série de múltiplas unidades utilizando um único ponto de tomada.",
+    "A alimentação via corrente doméstica dispensa o uso de caixas de controle ou dispositivos externos para operar."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_633444-MLA116500347702_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_905425-MLA117104810185_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_877271-MLA118698502417_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_690665-MLA116009336830_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB78857841?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB76791224",
+   "posicao_mais_vendidos": 7,
+   "categoria": "MLB436414",
+   "nome": "Kit 10 Sacos A Vácuo Reutilizáveis 50x60 Com Bomba Para Organização De Roupas (10x - 50x60), Casacos E Edredons Em Malas De Viagem De Avião Organizadores",
+   "marca": "Redfin",
+   "modelo": "bolsa diminuir volume",
+   "destaques": [
+    "Inclui bomba Sim.",
+    "Inclui válvula Sim.",
+    "É reutilizável Sim.",
+    "Kit com 10 sacos a vácuo 50x60 cm para compactar roupas, organizar armários, gavetas, malas e viagens com praticidade."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_626411-MLA123551379145_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_670128-MLA114764686776_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_823681-MLA114763898826_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_663828-MLA116132925897_082026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB76791224?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": []
+}
