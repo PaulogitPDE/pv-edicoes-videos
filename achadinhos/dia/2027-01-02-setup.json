@@ -1,0 +1,237 @@
+{
+ "data": "2027-01-02",
+ "tema": "setup",
+ "produtos": [
+  {
+   "id": "MLB45151298",
+   "posicao_mais_vendidos": 9,
+   "categoria": "MLB454379",
+   "nome": "Mouse Sem Fio Logitech M196 Com Conexão Bluetooth - Rosa Rosa",
+   "marca": "Logitech",
+   "modelo": "M196",
+   "destaques": [
+    "É sem fio.",
+    "Pode conectar-se a qualquer dispositivo via Bluetooth.",
+    "Orientação da mão: destro.",
+    "Com sensor óptico."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_862174-MLA99480177236_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_664165-MLA82792294887_022025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_959565-MLA87149159340_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_736448-MLA87148892796_072025-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB45151298?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB76818379",
+   "posicao_mais_vendidos": 17,
+   "categoria": "MLB417704",
+   "nome": "SmartWatch Redmi Watch 6 Active Amoled",
+   "marca": "Redmi",
+   "modelo": "Watch 6 active",
+   "destaques": [
+    "Tela LCD de 1.85 polegadas que exibe notificações e métricas esportivas sem a necessidade de usar o smartphone.",
+    "Bateria de 470 mAh com autonomia de 12 dias para manter o funcionamento do dispositivo durante o uso diário.",
+    "Classificação IP68 de resistência à água e poeira permitindo submersão em profundidade de até 1.5 metros.",
+    "Microfone e alto-falante integrados que permitem realizar e atender chamadas via Bluetooth diretamente no pulso."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_991748-MLA114600598916_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_995516-MLA114601010940_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_819169-MLA119249882172_112026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_801330-MLA115996144250_092026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB76818379?matt_word=paulovitorlemes&matt_tool=37931087"
+  },
+  {
+   "id": "MLB61540022",
+   "posicao_mais_vendidos": 18,
+   "categoria": "MLB417704",
+   "nome": "Smartwatch Amazfit BIP 6 GPS Preto com Pulseira de Silicone",
+   "marca": "Amazfit",
+   "modelo": "Hw9 Pro Max",
+   "destaques": [
+    "Duração da bateria de até 432 horas.",
+    "GPS integrado para rastreamento preciso de atividades.",
+    "Resistente à água para uso em diversas condições.",
+    "Funções de cronômetro e temporizador para treinos."
+   ],
+   "fotos": [
+    "https://http2.mlstatic.com/D_NQ_NP_779376-MLA99457419982_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_777453-MLA110739783972_052026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_713082-MLA111697044609_052026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_878373-MLA111698277119_052026-F.jpg"
+   ],
+   "preco": null,
+   "preco_de": null,
+   "link": "https://www.mercadolivre.com.br/p/MLB61540022?matt_word=paulovitorlemes&matt_tool=37931087"
+  }
+ ],
+ "recusados": [
+  {
+   "id": "MLB50860259",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB72674962",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB27065699",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82244143",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB24117280",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25980994",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64997788",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB51757399",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB53988081",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB68244387",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB32333269",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB48947564",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82231098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52053098",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB25263382",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB60049361",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53218854",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB53998755",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69012905",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB52304672",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB62754381",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB34229153",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB18010993",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB69736200",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB19444510",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB65103392",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB47407742",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB82887331",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB64922513",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB33997846",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB16211422",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB78867861",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB65770864",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB70387864",
+   "motivo": "categoria de risco"
+  },
+  {
+   "id": "MLB45127696",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB39936557",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB51757613",
+   "motivo": "sem marca"
+  },
+  {
+   "id": "MLB80248155",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB84258135",
+   "motivo": "eletrônico de marca desconhecida"
+  },
+  {
+   "id": "MLB66176437",
+   "motivo": "eletrônico de marca desconhecida"
+  }
+ ]
+}
